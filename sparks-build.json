@@ -1,0 +1,3130 @@
+{
+  "format": "sparks-build/1",
+  "title": "Eine App für das Deutsche Rote Kreuz (DRK), die Nutzer:innen",
+  "tokens": {
+    "colors": {
+      "bg": "#ffffff",
+      "surface": "#f2f2f2",
+      "text": "#333333",
+      "muted": "#666666",
+      "primary": "#e60005",
+      "primaryText": "#ffffff",
+      "accent": "#bdafa5",
+      "border": "#d9d9d9"
+    },
+    "fonts": {
+      "heading": "humanist",
+      "body": "humanist"
+    },
+    "radius": 0,
+    "density": "comfortable"
+  },
+  "environment": [
+    {
+      "id": "g-colors",
+      "kind": "group",
+      "label": "Colours"
+    },
+    {
+      "id": "c-bg",
+      "kind": "color",
+      "label": "Background",
+      "bind": {
+        "fn": "token",
+        "path": "colors.bg"
+      }
+    },
+    {
+      "id": "c-surface",
+      "kind": "color",
+      "label": "Surface",
+      "bind": {
+        "fn": "token",
+        "path": "colors.surface"
+      }
+    },
+    {
+      "id": "c-text",
+      "kind": "color",
+      "label": "Text",
+      "bind": {
+        "fn": "token",
+        "path": "colors.text"
+      }
+    },
+    {
+      "id": "c-muted",
+      "kind": "color",
+      "label": "Muted text",
+      "bind": {
+        "fn": "token",
+        "path": "colors.muted"
+      }
+    },
+    {
+      "id": "c-primary",
+      "kind": "color",
+      "label": "Primary",
+      "bind": {
+        "fn": "token",
+        "path": "colors.primary"
+      }
+    },
+    {
+      "id": "c-primaryText",
+      "kind": "color",
+      "label": "Text on primary",
+      "bind": {
+        "fn": "token",
+        "path": "colors.primaryText"
+      }
+    },
+    {
+      "id": "c-accent",
+      "kind": "color",
+      "label": "Accent",
+      "bind": {
+        "fn": "token",
+        "path": "colors.accent"
+      }
+    },
+    {
+      "id": "c-border",
+      "kind": "color",
+      "label": "Lines",
+      "bind": {
+        "fn": "token",
+        "path": "colors.border"
+      }
+    },
+    {
+      "id": "g-fonts",
+      "kind": "group",
+      "label": "Fonts"
+    },
+    {
+      "id": "f-heading",
+      "kind": "select",
+      "label": "Headings",
+      "options": [
+        {
+          "value": "system",
+          "label": "System sans"
+        },
+        {
+          "value": "humanist",
+          "label": "Humanist"
+        },
+        {
+          "value": "geometric",
+          "label": "Geometric"
+        },
+        {
+          "value": "rounded",
+          "label": "Rounded"
+        },
+        {
+          "value": "serif",
+          "label": "Serif"
+        },
+        {
+          "value": "mono",
+          "label": "Monospace"
+        }
+      ],
+      "bind": {
+        "fn": "token",
+        "path": "fonts.heading"
+      }
+    },
+    {
+      "id": "f-body",
+      "kind": "select",
+      "label": "Body text",
+      "options": [
+        {
+          "value": "system",
+          "label": "System sans"
+        },
+        {
+          "value": "humanist",
+          "label": "Humanist"
+        },
+        {
+          "value": "geometric",
+          "label": "Geometric"
+        },
+        {
+          "value": "rounded",
+          "label": "Rounded"
+        },
+        {
+          "value": "serif",
+          "label": "Serif"
+        },
+        {
+          "value": "mono",
+          "label": "Monospace"
+        }
+      ],
+      "bind": {
+        "fn": "token",
+        "path": "fonts.body"
+      }
+    },
+    {
+      "id": "g-shape",
+      "kind": "group",
+      "label": "Shape"
+    },
+    {
+      "id": "s-radius",
+      "kind": "slider",
+      "label": "Corner radius",
+      "min": 0,
+      "max": 32,
+      "step": 1,
+      "unit": "px",
+      "bind": {
+        "fn": "token",
+        "path": "radius"
+      }
+    },
+    {
+      "id": "s-density",
+      "kind": "select",
+      "label": "Spacing",
+      "options": [
+        {
+          "value": "compact",
+          "label": "Compact"
+        },
+        {
+          "value": "comfortable",
+          "label": "Comfortable"
+        },
+        {
+          "value": "spacious",
+          "label": "Spacious"
+        }
+      ],
+      "bind": {
+        "fn": "token",
+        "path": "density"
+      }
+    }
+  ],
+  "settings": {},
+  "pages": [
+    {
+      "name": "Home",
+      "doc": {
+        "id": "root",
+        "type": "page",
+        "props": {},
+        "children": [
+          {
+            "id": "nav",
+            "type": "nav",
+            "props": {
+              "brand": "Deutsches Rotes Kreuz · Ausbildungsweg"
+            },
+            "children": [
+              {
+                "id": "nav-home",
+                "type": "link",
+                "props": {
+                  "href": "/",
+                  "text": "Start"
+                }
+              },
+              {
+                "id": "nav-quali",
+                "type": "link",
+                "props": {
+                  "href": "/meine-qualifikationen",
+                  "text": "Meine Qualifikationen"
+                }
+              },
+              {
+                "id": "nav-pfad",
+                "type": "link",
+                "props": {
+                  "href": "/lernpfad",
+                  "text": "Lernpfad"
+                }
+              },
+              {
+                "id": "nav-baum",
+                "type": "link",
+                "props": {
+                  "href": "/ausbildungsbaum",
+                  "text": "Ausbildungsbaum"
+                }
+              },
+              {
+                "id": "nav-kurse",
+                "type": "link",
+                "props": {
+                  "href": "/kurssuche",
+                  "text": "Kurssuche"
+                }
+              },
+              {
+                "id": "nav-cta",
+                "type": "button",
+                "props": {
+                  "href": "/anmelden",
+                  "text": "Profil anlegen",
+                  "variant": "primary"
+                }
+              }
+            ]
+          },
+          {
+            "id": "hero",
+            "type": "section",
+            "props": {
+              "pad": "lg",
+              "tone": "default",
+              "align": "center",
+              "layout": "grid2"
+            },
+            "children": [
+              {
+                "id": "hero-text",
+                "type": "section",
+                "props": {
+                  "pad": "sm",
+                  "tone": "default",
+                  "align": "start",
+                  "layout": "stack"
+                },
+                "children": [
+                  {
+                    "id": "hero-badge",
+                    "type": "badge",
+                    "props": {
+                      "text": "Bildungsbörse · Aus- und Fortbildung"
+                    }
+                  },
+                  {
+                    "id": "hero-h1",
+                    "type": "heading",
+                    "props": {
+                      "text": "Dein Ausbildungsweg im DRK auf einen Blick",
+                      "align": "start",
+                      "color": "text",
+                      "level": "1"
+                    }
+                  },
+                  {
+                    "id": "hero-sub",
+                    "type": "text",
+                    "props": {
+                      "size": "lg",
+                      "text": "Trage ein, was du schon kannst und wohin du willst. Wir zeigen dir nach den geltenden Ausbildungsstandards, welche Kurse dir noch fehlen, in welcher Reihenfolge du sie belegst und wo der nächste Termin in deiner Nähe stattfindet.",
+                      "align": "start",
+                      "color": "muted"
+                    }
+                  },
+                  {
+                    "id": "hero-btns",
+                    "type": "section",
+                    "props": {
+                      "pad": "sm",
+                      "tone": "default",
+                      "align": "start",
+                      "layout": "row"
+                    },
+                    "children": [
+                      {
+                        "id": "hero-cta1",
+                        "type": "button",
+                        "props": {
+                          "href": "/anmelden",
+                          "text": "Profil anlegen",
+                          "variant": "primary"
+                        }
+                      },
+                      {
+                        "id": "hero-guest",
+                        "type": "button",
+                        "props": {
+                          "href": "/ausbildungsbaum",
+                          "text": "Als Gast nutzen",
+                          "variant": "secondary"
+                        }
+                      },
+                      {
+                        "id": "hero-cta2",
+                        "type": "button",
+                        "props": {
+                          "href": "/kurssuche",
+                          "text": "Kurse in der Nähe finden",
+                          "variant": "secondary"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "hero-img",
+                "type": "image",
+                "props": {
+                  "alt": "Ehrenamtliche bei einer Erste-Hilfe-Ausbildung im Schulungsraum",
+                  "label": "Ausbildungsgruppe übt Herz-Lungen-Wiederbelebung an Übungspuppen",
+                  "ratio": "4:3"
+                }
+              }
+            ]
+          },
+          {
+            "id": "qs",
+            "type": "section",
+            "props": {
+              "pad": "md",
+              "tone": "alt",
+              "align": "start",
+              "layout": "stack"
+            },
+            "children": [
+              {
+                "id": "qs-h",
+                "type": "heading",
+                "props": {
+                  "text": "Kurse in der Bildungsbörse finden",
+                  "align": "start",
+                  "color": "text",
+                  "level": "2"
+                }
+              },
+              {
+                "id": "qs-f",
+                "type": "form",
+                "props": {
+                  "title": "Suche und Filter",
+                  "submit": "Kurse anzeigen"
+                },
+                "children": [
+                  {
+                    "id": "qs-i1",
+                    "type": "input",
+                    "props": {
+                      "kind": "text",
+                      "label": "Suchbegriff",
+                      "required": false,
+                      "placeholder": "z. B. Sanitätsdienst, Erste Hilfe"
+                    }
+                  },
+                  {
+                    "id": "qs-i2",
+                    "type": "input",
+                    "props": {
+                      "kind": "text",
+                      "label": "PLZ oder Ort",
+                      "required": false,
+                      "placeholder": "z. B. 40476 Düsseldorf"
+                    }
+                  },
+                  {
+                    "id": "qs-i3",
+                    "type": "input",
+                    "props": {
+                      "kind": "number",
+                      "label": "Umkreis in km",
+                      "required": false,
+                      "placeholder": "10, 25 oder 50"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "qs-row",
+                "type": "section",
+                "props": {
+                  "pad": "sm",
+                  "tone": "alt",
+                  "align": "start",
+                  "layout": "row"
+                },
+                "children": [
+                  {
+                    "id": "qs-t",
+                    "type": "text",
+                    "props": {
+                      "size": "sm",
+                      "text": "Kategorien:",
+                      "color": "muted"
+                    }
+                  },
+                  {
+                    "id": "qs-b1",
+                    "type": "badge",
+                    "props": {
+                      "text": "Erste Hilfe"
+                    }
+                  },
+                  {
+                    "id": "qs-b2",
+                    "type": "badge",
+                    "props": {
+                      "text": "Sanitätsdienst"
+                    }
+                  },
+                  {
+                    "id": "qs-b3",
+                    "type": "badge",
+                    "props": {
+                      "text": "Führung"
+                    }
+                  },
+                  {
+                    "id": "qs-b4",
+                    "type": "badge",
+                    "props": {
+                      "text": "Betreuungsdienst"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "steps",
+            "type": "section",
+            "props": {
+              "pad": "lg",
+              "tone": "default",
+              "align": "center",
+              "layout": "stack"
+            },
+            "children": [
+              {
+                "id": "steps-h",
+                "type": "heading",
+                "props": {
+                  "text": "In drei Schritten zum nächsten Kurs",
+                  "align": "center",
+                  "color": "text",
+                  "level": "2"
+                }
+              },
+              {
+                "id": "steps-grid",
+                "type": "section",
+                "props": {
+                  "pad": "sm",
+                  "tone": "default",
+                  "align": "start",
+                  "layout": "grid3"
+                },
+                "children": [
+                  {
+                    "id": "step1",
+                    "type": "card",
+                    "props": {
+                      "tone": "alt"
+                    },
+                    "children": [
+                      {
+                        "id": "step1-b",
+                        "type": "badge",
+                        "props": {
+                          "text": "Schritt 1"
+                        }
+                      },
+                      {
+                        "id": "step1-h",
+                        "type": "heading",
+                        "props": {
+                          "text": "Qualifikationen eintragen",
+                          "align": "start",
+                          "color": "text",
+                          "level": "3"
+                        }
+                      },
+                      {
+                        "id": "step1-t",
+                        "type": "text",
+                        "props": {
+                          "size": "md",
+                          "text": "Erfasse deine abgeschlossenen Aus- und Fortbildungen samt Datum und lege fest, welche Qualifikation du als Nächstes anstrebst.",
+                          "align": "start",
+                          "color": "muted"
+                        }
+                      },
+                      {
+                        "id": "step1-l",
+                        "type": "link",
+                        "props": {
+                          "href": "/meine-qualifikationen",
+                          "text": "Zu meinen Qualifikationen"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "step2",
+                    "type": "card",
+                    "props": {
+                      "tone": "alt"
+                    },
+                    "children": [
+                      {
+                        "id": "step2-b",
+                        "type": "badge",
+                        "props": {
+                          "text": "Schritt 2"
+                        }
+                      },
+                      {
+                        "id": "step2-h",
+                        "type": "heading",
+                        "props": {
+                          "text": "Lernpfad sehen",
+                          "align": "start",
+                          "color": "text",
+                          "level": "3"
+                        }
+                      },
+                      {
+                        "id": "step2-t",
+                        "type": "text",
+                        "props": {
+                          "size": "md",
+                          "text": "Die App gleicht dein Profil mit den Ausbildungsvoraussetzungen ab und zeigt dir, welche Module fehlen und in welcher Reihenfolge sie aufeinander aufbauen.",
+                          "align": "start",
+                          "color": "muted"
+                        }
+                      },
+                      {
+                        "id": "step2-l",
+                        "type": "link",
+                        "props": {
+                          "href": "/lernpfad",
+                          "text": "Lernpfad ansehen"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "step3",
+                    "type": "card",
+                    "props": {
+                      "tone": "alt"
+                    },
+                    "children": [
+                      {
+                        "id": "step3-b",
+                        "type": "badge",
+                        "props": {
+                          "text": "Schritt 3"
+                        }
+                      },
+                      {
+                        "id": "step3-h",
+                        "type": "heading",
+                        "props": {
+                          "text": "Kurs in der Nähe buchen",
+                          "align": "start",
+                          "color": "text",
+                          "level": "3"
+                        }
+                      },
+                      {
+                        "id": "step3-t",
+                        "type": "text",
+                        "props": {
+                          "size": "md",
+                          "text": "Aktuelle Termine aus der Bildungsbörse, gefiltert nach deinem Umkreis. Mit einem Klick gelangst du direkt zur Anmeldung.",
+                          "align": "start",
+                          "color": "muted"
+                        }
+                      },
+                      {
+                        "id": "step3-l",
+                        "type": "link",
+                        "props": {
+                          "href": "/kurssuche",
+                          "text": "Kurssuche öffnen"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "progress",
+            "type": "section",
+            "props": {
+              "pad": "lg",
+              "tone": "default",
+              "align": "center",
+              "layout": "grid2"
+            },
+            "children": [
+              {
+                "id": "prog-text",
+                "type": "section",
+                "props": {
+                  "pad": "sm",
+                  "tone": "default",
+                  "align": "start",
+                  "layout": "stack"
+                },
+                "children": [
+                  {
+                    "id": "prog-h",
+                    "type": "heading",
+                    "props": {
+                      "text": "Dein Fortschritt – immer im Blick",
+                      "align": "start",
+                      "color": "text",
+                      "level": "2"
+                    }
+                  },
+                  {
+                    "id": "prog-t",
+                    "type": "text",
+                    "props": {
+                      "size": "md",
+                      "text": "Sobald dein Profil steht, siehst du hier, was erledigt ist, was als Nächstes ansteht und wann Auffrischungen fällig werden.",
+                      "align": "start",
+                      "color": "muted"
+                    }
+                  },
+                  {
+                    "id": "prog-l",
+                    "type": "link",
+                    "props": {
+                      "href": "/lernpfad",
+                      "text": "Vollständigen Lernpfad öffnen"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "prog-card",
+                "type": "card",
+                "props": {
+                  "tone": "alt"
+                },
+                "children": [
+                  {
+                    "id": "prog-badge",
+                    "type": "badge",
+                    "props": {
+                      "text": "Beispielansicht"
+                    }
+                  },
+                  {
+                    "id": "prog-goal",
+                    "type": "heading",
+                    "props": {
+                      "text": "Ziel: Sanitätsdienst",
+                      "align": "start",
+                      "color": "text",
+                      "level": "3"
+                    }
+                  },
+                  {
+                    "id": "prog-done-h",
+                    "type": "text",
+                    "props": {
+                      "size": "sm",
+                      "text": "Abgeschlossen",
+                      "align": "start",
+                      "color": "muted"
+                    }
+                  },
+                  {
+                    "id": "prog-done",
+                    "type": "list",
+                    "props": {
+                      "items": "Erste-Hilfe-Ausbildung\nRotkreuz-Einführungsseminar",
+                      "ordered": false
+                    }
+                  },
+                  {
+                    "id": "prog-div",
+                    "type": "divider",
+                    "props": {}
+                  },
+                  {
+                    "id": "prog-next-h",
+                    "type": "text",
+                    "props": {
+                      "size": "sm",
+                      "text": "Noch offen – in dieser Reihenfolge",
+                      "align": "start",
+                      "color": "muted"
+                    }
+                  },
+                  {
+                    "id": "prog-next",
+                    "type": "list",
+                    "props": {
+                      "items": "Sanitätsausbildung Teil A\nSanitätsausbildung Teil B\nPraktikum im Sanitätsdienst",
+                      "ordered": true
+                    }
+                  },
+                  {
+                    "id": "prog-btn",
+                    "type": "button",
+                    "props": {
+                      "href": "/kurssuche",
+                      "text": "Passende Kurse finden",
+                      "variant": "secondary"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "cta",
+            "type": "section",
+            "props": {
+              "pad": "lg",
+              "tone": "accent",
+              "align": "center",
+              "layout": "stack"
+            },
+            "children": [
+              {
+                "id": "cta-h",
+                "type": "heading",
+                "props": {
+                  "text": "Bereit für deinen nächsten Schritt im DRK?",
+                  "align": "center",
+                  "color": "primaryText",
+                  "level": "2"
+                }
+              },
+              {
+                "id": "cta-t",
+                "type": "text",
+                "props": {
+                  "size": "lg",
+                  "text": "Lege dein Profil an, trage deine Qualifikationen ein und erhalte deinen persönlichen Lernpfad.",
+                  "align": "center",
+                  "color": "primaryText"
+                }
+              },
+              {
+                "id": "cta-btn",
+                "type": "button",
+                "props": {
+                  "href": "/anmelden",
+                  "text": "Profil anlegen",
+                  "variant": "primary"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Meine Qualifikationen",
+      "doc": {
+        "id": "root",
+        "type": "page",
+        "props": {},
+        "children": [
+          {
+            "id": "nav1",
+            "type": "nav",
+            "props": {
+              "brand": "DRK Lernpfad"
+            },
+            "children": [
+              {
+                "id": "nl1",
+                "type": "link",
+                "props": {
+                  "href": "/home",
+                  "text": "Home"
+                }
+              },
+              {
+                "id": "nl2",
+                "type": "link",
+                "props": {
+                  "href": "/lernpfad",
+                  "text": "Lernpfad"
+                }
+              },
+              {
+                "id": "nl5",
+                "type": "link",
+                "props": {
+                  "href": "/ausbildungsbaum",
+                  "text": "Ausbildungsbaum"
+                }
+              },
+              {
+                "id": "nl3",
+                "type": "link",
+                "props": {
+                  "href": "/kurssuche",
+                  "text": "Kurssuche"
+                }
+              },
+              {
+                "id": "nl4",
+                "type": "link",
+                "props": {
+                  "href": "/meine-qualifikationen",
+                  "text": "Meine Qualifikationen"
+                }
+              },
+              {
+                "id": "nb1",
+                "type": "button",
+                "props": {
+                  "href": "#nachweis-eintragen",
+                  "text": "Nachweis eintragen",
+                  "variant": "primary"
+                }
+              }
+            ]
+          },
+          {
+            "id": "hero",
+            "type": "section",
+            "props": {
+              "pad": "lg",
+              "tone": "accent",
+              "align": "start",
+              "layout": "stack"
+            },
+            "children": [
+              {
+                "id": "h1",
+                "type": "heading",
+                "props": {
+                  "text": "Meine Qualifikationen",
+                  "align": "start",
+                  "level": "1"
+                }
+              },
+              {
+                "id": "ht1",
+                "type": "text",
+                "props": {
+                  "size": "lg",
+                  "text": "Hier siehst du alle deine Aus- und Fortbildungen auf einen Blick. Trage neue Nachweise ein und wähle deine Zielqualifikation. Wir zeigen dir dann, welche Kurse dir noch fehlen.",
+                  "align": "start"
+                }
+              },
+              {
+                "id": "hb1",
+                "type": "button",
+                "props": {
+                  "href": "#nachweis-eintragen",
+                  "text": "Neuen Nachweis eintragen",
+                  "variant": "primary"
+                }
+              },
+              {
+                "id": "hb2",
+                "type": "button",
+                "props": {
+                  "href": "/lernpfad",
+                  "text": "Zu meinem Lernpfad",
+                  "variant": "secondary"
+                }
+              }
+            ]
+          },
+          {
+            "id": "nachweise",
+            "type": "section",
+            "props": {
+              "pad": "lg",
+              "tone": "default",
+              "align": "start",
+              "layout": "stack"
+            },
+            "children": [
+              {
+                "id": "nh",
+                "type": "heading",
+                "props": {
+                  "text": "Vorhandene Nachweise",
+                  "level": "2"
+                }
+              },
+              {
+                "id": "nt",
+                "type": "text",
+                "props": {
+                  "size": "md",
+                  "text": "Abgelaufene oder bald ablaufende Qualifikationen solltest du rechtzeitig auffrischen. Passende Termine findest du in der Kurssuche.",
+                  "color": "muted"
+                }
+              },
+              {
+                "id": "ng",
+                "type": "section",
+                "props": {
+                  "pad": "sm",
+                  "tone": "default",
+                  "layout": "grid3"
+                },
+                "children": [
+                  {
+                    "id": "c1",
+                    "type": "card",
+                    "props": {
+                      "tone": "default"
+                    },
+                    "children": [
+                      {
+                        "id": "c1b",
+                        "type": "badge",
+                        "props": {
+                          "text": "gültig"
+                        }
+                      },
+                      {
+                        "id": "c1h",
+                        "type": "heading",
+                        "props": {
+                          "text": "Erste-Hilfe-Ausbildung",
+                          "level": "3"
+                        }
+                      },
+                      {
+                        "id": "c1t",
+                        "type": "text",
+                        "props": {
+                          "size": "sm",
+                          "text": "Abgeschlossen am 10.09.2025 · gültig bis 10.09.2027",
+                          "color": "muted"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "c2",
+                    "type": "card",
+                    "props": {
+                      "tone": "default"
+                    },
+                    "children": [
+                      {
+                        "id": "c2b",
+                        "type": "badge",
+                        "props": {
+                          "text": "gültig"
+                        }
+                      },
+                      {
+                        "id": "c2h",
+                        "type": "heading",
+                        "props": {
+                          "text": "Rotkreuz-Einführungsseminar",
+                          "level": "3"
+                        }
+                      },
+                      {
+                        "id": "c2t",
+                        "type": "text",
+                        "props": {
+                          "size": "sm",
+                          "text": "Abgeschlossen am 05.05.2024 · unbefristet gültig",
+                          "color": "muted"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "c3",
+                    "type": "card",
+                    "props": {
+                      "tone": "alt"
+                    },
+                    "children": [
+                      {
+                        "id": "c3b",
+                        "type": "badge",
+                        "props": {
+                          "text": "läuft bald ab"
+                        }
+                      },
+                      {
+                        "id": "c3h",
+                        "type": "heading",
+                        "props": {
+                          "text": "Herz-Lungen-Wiederbelebung mit AED",
+                          "level": "3"
+                        }
+                      },
+                      {
+                        "id": "c3t",
+                        "type": "text",
+                        "props": {
+                          "size": "sm",
+                          "text": "Abgeschlossen am 20.01.2025 · gültig bis 20.01.2027. Jetzt einen Auffrischungskurs buchen.",
+                          "color": "muted"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "nachweis-eintragen",
+            "type": "section",
+            "props": {
+              "pad": "lg",
+              "tone": "alt",
+              "align": "start",
+              "layout": "stack"
+            },
+            "children": [
+              {
+                "id": "fh",
+                "type": "heading",
+                "props": {
+                  "text": "Nachweis eintragen",
+                  "level": "2"
+                }
+              },
+              {
+                "id": "ft",
+                "type": "text",
+                "props": {
+                  "size": "md",
+                  "text": "Trage absolvierte Aus- und Fortbildungen ein. Das Gültigkeitsdatum findest du in der Regel auf deiner Teilnahmebescheinigung.",
+                  "color": "muted"
+                }
+              },
+              {
+                "id": "f1",
+                "type": "form",
+                "props": {
+                  "title": "Neue Aus- oder Fortbildung",
+                  "submit": "Nachweis speichern"
+                },
+                "children": [
+                  {
+                    "id": "fi1",
+                    "type": "input",
+                    "props": {
+                      "kind": "text",
+                      "label": "Kursname",
+                      "required": true,
+                      "placeholder": "z. B. Sanitätsdienst-Grundausbildung"
+                    }
+                  },
+                  {
+                    "id": "fi2",
+                    "type": "input",
+                    "props": {
+                      "kind": "date",
+                      "label": "Abschlussdatum",
+                      "required": true,
+                      "placeholder": "TT.MM.JJJJ"
+                    }
+                  },
+                  {
+                    "id": "fi3",
+                    "type": "input",
+                    "props": {
+                      "kind": "date",
+                      "label": "Gültig bis",
+                      "required": false,
+                      "placeholder": "Leer lassen, wenn unbefristet"
+                    }
+                  },
+                  {
+                    "id": "fta",
+                    "type": "textarea",
+                    "props": {
+                      "rows": 3,
+                      "label": "Ausbildungsstelle und Hinweise",
+                      "placeholder": "z. B. DRK-Kreisverband, Lehrgangsnummer"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ziele",
+            "type": "section",
+            "props": {
+              "pad": "lg",
+              "tone": "default",
+              "align": "start",
+              "layout": "stack"
+            },
+            "children": [
+              {
+                "id": "zh",
+                "type": "heading",
+                "props": {
+                  "text": "Gewünschte Zielqualifikation",
+                  "level": "2"
+                }
+              },
+              {
+                "id": "zt",
+                "type": "text",
+                "props": {
+                  "size": "md",
+                  "text": "Wähle aus, welche Qualifikation du erreichen möchtest. Dein Lernpfad zeigt dir danach nach DRK-Ausbildungsstandards, welche Kurse fehlen und in welcher Reihenfolge du sie absolvierst.",
+                  "color": "muted"
+                }
+              },
+              {
+                "id": "zg",
+                "type": "section",
+                "props": {
+                  "pad": "sm",
+                  "tone": "default",
+                  "layout": "grid3"
+                },
+                "children": [
+                  {
+                    "id": "z1",
+                    "type": "card",
+                    "props": {
+                      "tone": "default"
+                    },
+                    "children": [
+                      {
+                        "id": "z1h",
+                        "type": "heading",
+                        "props": {
+                          "text": "Sanitäter:in",
+                          "level": "3"
+                        }
+                      },
+                      {
+                        "id": "z1t",
+                        "type": "text",
+                        "props": {
+                          "size": "sm",
+                          "text": "Für Einsätze im Sanitätsdienst bei Veranstaltungen und im Bevölkerungsschutz."
+                        }
+                      },
+                      {
+                        "id": "z1b",
+                        "type": "button",
+                        "props": {
+                          "href": "/lernpfad",
+                          "text": "Als Ziel wählen",
+                          "variant": "primary"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "z2",
+                    "type": "card",
+                    "props": {
+                      "tone": "default"
+                    },
+                    "children": [
+                      {
+                        "id": "z2h",
+                        "type": "heading",
+                        "props": {
+                          "text": "Rettungshelfer:in",
+                          "level": "3"
+                        }
+                      },
+                      {
+                        "id": "z2t",
+                        "type": "text",
+                        "props": {
+                          "size": "sm",
+                          "text": "Für die Unterstützung im Krankentransport und Rettungsdienst."
+                        }
+                      },
+                      {
+                        "id": "z2b",
+                        "type": "button",
+                        "props": {
+                          "href": "/lernpfad",
+                          "text": "Als Ziel wählen",
+                          "variant": "primary"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "z3",
+                    "type": "card",
+                    "props": {
+                      "tone": "default"
+                    },
+                    "children": [
+                      {
+                        "id": "z3h",
+                        "type": "heading",
+                        "props": {
+                          "text": "Rettungssanitäter:in",
+                          "level": "3"
+                        }
+                      },
+                      {
+                        "id": "z3t",
+                        "type": "text",
+                        "props": {
+                          "size": "sm",
+                          "text": "Für die qualifizierte Mitarbeit im Rettungsdienst auf dem Rettungswagen."
+                        }
+                      },
+                      {
+                        "id": "z3b",
+                        "type": "button",
+                        "props": {
+                          "href": "/lernpfad",
+                          "text": "Als Ziel wählen",
+                          "variant": "primary"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "cta",
+            "type": "section",
+            "props": {
+              "pad": "lg",
+              "tone": "dark",
+              "align": "center",
+              "layout": "stack"
+            },
+            "children": [
+              {
+                "id": "ctah",
+                "type": "heading",
+                "props": {
+                  "text": "Bereit für den nächsten Schritt?",
+                  "align": "center",
+                  "level": "2"
+                }
+              },
+              {
+                "id": "ctat",
+                "type": "text",
+                "props": {
+                  "size": "md",
+                  "text": "Sieh dir deinen persönlichen Lernpfad an oder finde direkt freie Kurse aus der Bildungsbörse in deiner Nähe.",
+                  "align": "center"
+                }
+              },
+              {
+                "id": "ctab1",
+                "type": "button",
+                "props": {
+                  "href": "/ausbildungsbaum",
+                  "text": "Ausbildungsbaum ansehen",
+                  "variant": "primary"
+                }
+              },
+              {
+                "id": "ctab2",
+                "type": "button",
+                "props": {
+                  "href": "/kurssuche",
+                  "text": "Kurse in der Nähe finden",
+                  "variant": "secondary"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Lernpfad",
+      "doc": {
+        "id": "root",
+        "type": "page",
+        "props": {},
+        "children": [
+          {
+            "id": "nav",
+            "type": "nav",
+            "props": {
+              "brand": "DRK Lernpfad"
+            },
+            "children": [
+              {
+                "id": "nl1",
+                "type": "link",
+                "props": {
+                  "href": "/home",
+                  "text": "Home"
+                }
+              },
+              {
+                "id": "nl2",
+                "type": "link",
+                "props": {
+                  "href": "/meine-qualifikationen",
+                  "text": "Meine Qualifikationen"
+                }
+              },
+              {
+                "id": "nl3",
+                "type": "link",
+                "props": {
+                  "href": "/lernpfad",
+                  "text": "Lernpfad"
+                }
+              },
+              {
+                "id": "nl4",
+                "type": "link",
+                "props": {
+                  "href": "/kurssuche",
+                  "text": "Kurssuche"
+                }
+              }
+            ]
+          },
+          {
+            "id": "hero",
+            "type": "section",
+            "props": {
+              "pad": "lg",
+              "tone": "alt",
+              "align": "start",
+              "layout": "stack"
+            },
+            "children": [
+              {
+                "id": "h1",
+                "type": "heading",
+                "props": {
+                  "text": "Dein Lernpfad zur Zielqualifikation",
+                  "level": "1"
+                }
+              },
+              {
+                "id": "ht",
+                "type": "text",
+                "props": {
+                  "size": "lg",
+                  "text": "Wähle eine Zielqualifikation. Wir gleichen sie mit deinen eingetragenen Nachweisen ab und zeigen dir nach den Ausbildungsvorgaben, welche Module noch fehlen und in welcher Reihenfolge du sie absolvierst.",
+                  "color": "muted"
+                }
+              },
+              {
+                "id": "hin",
+                "type": "input",
+                "props": {
+                  "kind": "text",
+                  "label": "Zielqualifikation",
+                  "required": true,
+                  "placeholder": "z. B. Sanitäter:in"
+                }
+              },
+              {
+                "id": "hrow",
+                "type": "section",
+                "props": {
+                  "pad": "sm",
+                  "align": "start",
+                  "layout": "row"
+                },
+                "children": [
+                  {
+                    "id": "hb1",
+                    "type": "button",
+                    "props": {
+                      "href": "#schritte",
+                      "text": "Lernpfad anzeigen",
+                      "variant": "primary"
+                    }
+                  },
+                  {
+                    "id": "hb2",
+                    "type": "button",
+                    "props": {
+                      "href": "/meine-qualifikationen",
+                      "text": "Nachweise ergänzen",
+                      "variant": "secondary"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "status",
+            "type": "section",
+            "props": {
+              "pad": "md",
+              "layout": "grid3"
+            },
+            "children": [
+              {
+                "id": "sc1",
+                "type": "card",
+                "props": {
+                  "tone": "default"
+                },
+                "children": [
+                  {
+                    "id": "sc1b",
+                    "type": "badge",
+                    "props": {
+                      "text": "Ziel"
+                    }
+                  },
+                  {
+                    "id": "sc1h",
+                    "type": "heading",
+                    "props": {
+                      "text": "Sanitäter:in",
+                      "level": "3"
+                    }
+                  },
+                  {
+                    "id": "sc1t",
+                    "type": "text",
+                    "props": {
+                      "size": "sm",
+                      "text": "Beispielhafte Zielqualifikation im Sanitätsdienst.",
+                      "color": "muted"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "sc2",
+                "type": "card",
+                "props": {
+                  "tone": "default"
+                },
+                "children": [
+                  {
+                    "id": "sc2b",
+                    "type": "badge",
+                    "props": {
+                      "text": "Erledigt"
+                    }
+                  },
+                  {
+                    "id": "sc2h",
+                    "type": "heading",
+                    "props": {
+                      "text": "2 von 5 Schritten",
+                      "level": "3"
+                    }
+                  },
+                  {
+                    "id": "sc2t",
+                    "type": "text",
+                    "props": {
+                      "size": "sm",
+                      "text": "Auf Basis deiner eingetragenen Nachweise.",
+                      "color": "muted"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "sc3",
+                "type": "card",
+                "props": {
+                  "tone": "default"
+                },
+                "children": [
+                  {
+                    "id": "sc3b",
+                    "type": "badge",
+                    "props": {
+                      "text": "Als Nächstes"
+                    }
+                  },
+                  {
+                    "id": "sc3h",
+                    "type": "heading",
+                    "props": {
+                      "text": "Schritt 3: Sanitätsausbildung",
+                      "level": "3"
+                    }
+                  },
+                  {
+                    "id": "sc3t",
+                    "type": "text",
+                    "props": {
+                      "size": "sm",
+                      "text": "Alle Voraussetzungen für diesen Schritt sind erfüllt.",
+                      "color": "muted"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "schritte",
+            "type": "section",
+            "props": {
+              "pad": "lg",
+              "layout": "stack"
+            },
+            "children": [
+              {
+                "id": "sh",
+                "type": "heading",
+                "props": {
+                  "text": "Deine Schritte in Reihenfolge",
+                  "level": "2"
+                }
+              },
+              {
+                "id": "st1",
+                "type": "card",
+                "props": {
+                  "tone": "alt"
+                },
+                "children": [
+                  {
+                    "id": "st1b",
+                    "type": "badge",
+                    "props": {
+                      "text": "✓ Erledigt"
+                    }
+                  },
+                  {
+                    "id": "st1h",
+                    "type": "heading",
+                    "props": {
+                      "text": "1. Erste-Hilfe-Ausbildung",
+                      "level": "3"
+                    }
+                  },
+                  {
+                    "id": "st1t",
+                    "type": "text",
+                    "props": {
+                      "text": "Grundlage für alle weiteren Module. Dein Nachweis ist hinterlegt.",
+                      "color": "muted"
+                    }
+                  },
+                  {
+                    "id": "st1l",
+                    "type": "link",
+                    "props": {
+                      "href": "/meine-qualifikationen",
+                      "text": "Nachweis ansehen"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "st2",
+                "type": "card",
+                "props": {
+                  "tone": "alt"
+                },
+                "children": [
+                  {
+                    "id": "st2b",
+                    "type": "badge",
+                    "props": {
+                      "text": "✓ Erledigt"
+                    }
+                  },
+                  {
+                    "id": "st2h",
+                    "type": "heading",
+                    "props": {
+                      "text": "2. Rotkreuz-Einführungsseminar",
+                      "level": "3"
+                    }
+                  },
+                  {
+                    "id": "st2t",
+                    "type": "text",
+                    "props": {
+                      "text": "Vermittelt Grundsätze und Aufbau des Roten Kreuzes. Dein Nachweis ist hinterlegt.",
+                      "color": "muted"
+                    }
+                  },
+                  {
+                    "id": "st2l",
+                    "type": "link",
+                    "props": {
+                      "href": "/meine-qualifikationen",
+                      "text": "Nachweis ansehen"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "st3",
+                "type": "card",
+                "props": {
+                  "tone": "default"
+                },
+                "children": [
+                  {
+                    "id": "st3b",
+                    "type": "badge",
+                    "props": {
+                      "text": "Offen · Jetzt möglich"
+                    }
+                  },
+                  {
+                    "id": "st3h",
+                    "type": "heading",
+                    "props": {
+                      "text": "3. Sanitätsausbildung (Grundlagen)",
+                      "level": "3"
+                    }
+                  },
+                  {
+                    "id": "st3t",
+                    "type": "text",
+                    "props": {
+                      "text": "Voraussetzung: Erste-Hilfe-Ausbildung und Einführungsseminar – beides erfüllt."
+                    }
+                  },
+                  {
+                    "id": "st3btn",
+                    "type": "button",
+                    "props": {
+                      "href": "/kurssuche",
+                      "text": "Passende Kurse finden",
+                      "variant": "primary"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "st4",
+                "type": "card",
+                "props": {
+                  "tone": "default"
+                },
+                "children": [
+                  {
+                    "id": "st4b",
+                    "type": "badge",
+                    "props": {
+                      "text": "Offen · Gesperrt"
+                    }
+                  },
+                  {
+                    "id": "st4h",
+                    "type": "heading",
+                    "props": {
+                      "text": "4. Sanitätsausbildung (Aufbau)",
+                      "level": "3"
+                    }
+                  },
+                  {
+                    "id": "st4t",
+                    "type": "text",
+                    "props": {
+                      "text": "Voraussetzung: Abschluss von Schritt 3. Baut direkt auf den Grundlagen auf."
+                    }
+                  },
+                  {
+                    "id": "st4btn",
+                    "type": "button",
+                    "props": {
+                      "href": "/kurssuche",
+                      "text": "Passende Kurse finden",
+                      "variant": "secondary"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "st5",
+                "type": "card",
+                "props": {
+                  "tone": "default"
+                },
+                "children": [
+                  {
+                    "id": "st5b",
+                    "type": "badge",
+                    "props": {
+                      "text": "Offen · Gesperrt"
+                    }
+                  },
+                  {
+                    "id": "st5h",
+                    "type": "heading",
+                    "props": {
+                      "text": "5. Praktikum und Abschlussprüfung",
+                      "level": "3"
+                    }
+                  },
+                  {
+                    "id": "st5t",
+                    "type": "text",
+                    "props": {
+                      "text": "Voraussetzung: Schritte 1 bis 4 abgeschlossen. Danach gilt die Zielqualifikation als erreicht."
+                    }
+                  },
+                  {
+                    "id": "st5btn",
+                    "type": "button",
+                    "props": {
+                      "href": "/kurssuche",
+                      "text": "Passende Kurse finden",
+                      "variant": "secondary"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "info",
+            "type": "section",
+            "props": {
+              "pad": "md",
+              "tone": "alt",
+              "layout": "grid2"
+            },
+            "children": [
+              {
+                "id": "ic1",
+                "type": "card",
+                "props": {
+                  "tone": "default"
+                },
+                "children": [
+                  {
+                    "id": "ic1h",
+                    "type": "heading",
+                    "props": {
+                      "text": "So liest du deinen Lernpfad",
+                      "level": "3"
+                    }
+                  },
+                  {
+                    "id": "ic1l",
+                    "type": "list",
+                    "props": {
+                      "items": "Erledigt: Nachweis liegt in deinem Profil vor\nJetzt möglich: alle Voraussetzungen erfüllt\nGesperrt: ein vorheriger Schritt fehlt noch",
+                      "ordered": false
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "ic2",
+                "type": "card",
+                "props": {
+                  "tone": "default"
+                },
+                "children": [
+                  {
+                    "id": "ic2h",
+                    "type": "heading",
+                    "props": {
+                      "text": "Hinweis zu den Vorgaben",
+                      "level": "3"
+                    }
+                  },
+                  {
+                    "id": "ic2t",
+                    "type": "text",
+                    "props": {
+                      "text": "Reihenfolge und Voraussetzungen richten sich nach den Ausbildungsvorgaben. Regionale Abweichungen klärst du am besten mit deiner Ausbildungsleitung vor Ort.",
+                      "color": "muted"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "cta",
+            "type": "section",
+            "props": {
+              "pad": "lg",
+              "tone": "dark",
+              "align": "center",
+              "layout": "stack"
+            },
+            "children": [
+              {
+                "id": "ctah",
+                "type": "heading",
+                "props": {
+                  "text": "Bereit für den nächsten Schritt?",
+                  "align": "center",
+                  "level": "2"
+                }
+              },
+              {
+                "id": "ctat",
+                "type": "text",
+                "props": {
+                  "text": "Finde Kurse aus der Bildungsbörse in deiner Nähe und melde dich direkt an.",
+                  "align": "center"
+                }
+              },
+              {
+                "id": "ctab",
+                "type": "button",
+                "props": {
+                  "href": "/kurssuche",
+                  "text": "Kurse in meiner Nähe suchen",
+                  "variant": "primary"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Kurssuche",
+      "doc": {
+        "id": "root",
+        "type": "page",
+        "props": {},
+        "children": [
+          {
+            "id": "nav",
+            "type": "nav",
+            "props": {
+              "brand": "DRK Qualifikationsplaner"
+            },
+            "children": [
+              {
+                "id": "nl1",
+                "type": "link",
+                "props": {
+                  "href": "/home",
+                  "text": "Home"
+                }
+              },
+              {
+                "id": "nl2",
+                "type": "link",
+                "props": {
+                  "href": "/meine-qualifikationen",
+                  "text": "Meine Qualifikationen"
+                }
+              },
+              {
+                "id": "nl3",
+                "type": "link",
+                "props": {
+                  "href": "/lernpfad",
+                  "text": "Lernpfad"
+                }
+              },
+              {
+                "id": "nl4",
+                "type": "link",
+                "props": {
+                  "href": "/kurssuche",
+                  "text": "Kurssuche"
+                }
+              }
+            ]
+          },
+          {
+            "id": "hero",
+            "type": "section",
+            "props": {
+              "pad": "lg",
+              "tone": "alt",
+              "align": "start",
+              "layout": "stack"
+            },
+            "children": [
+              {
+                "id": "hb",
+                "type": "badge",
+                "props": {
+                  "text": "Live aus der Bildungsbörse"
+                }
+              },
+              {
+                "id": "hh",
+                "type": "heading",
+                "props": {
+                  "text": "Kurssuche",
+                  "align": "start",
+                  "level": "1"
+                }
+              },
+              {
+                "id": "ht",
+                "type": "text",
+                "props": {
+                  "size": "lg",
+                  "text": "Finde Aus- und Fortbildungen in deiner Nähe. Gib einen Suchbegriff und deine Postleitzahl ein, wähle den Umkreis und melde dich direkt in der Bildungsbörse an.",
+                  "align": "start",
+                  "color": "muted"
+                }
+              }
+            ]
+          },
+          {
+            "id": "search",
+            "type": "section",
+            "props": {
+              "pad": "md",
+              "tone": "default",
+              "align": "start",
+              "layout": "stack"
+            },
+            "children": [
+              {
+                "id": "sf",
+                "type": "form",
+                "props": {
+                  "title": "Kurse finden",
+                  "submit": "Kurse suchen"
+                },
+                "children": [
+                  {
+                    "id": "si1",
+                    "type": "input",
+                    "props": {
+                      "kind": "text",
+                      "label": "Suchbegriff",
+                      "required": false,
+                      "placeholder": "z. B. Sanitätsdienst, Erste Hilfe, Gruppenführer"
+                    }
+                  },
+                  {
+                    "id": "si2",
+                    "type": "input",
+                    "props": {
+                      "kind": "text",
+                      "label": "Postleitzahl",
+                      "required": true,
+                      "placeholder": "z. B. 10115"
+                    }
+                  },
+                  {
+                    "id": "si3",
+                    "type": "input",
+                    "props": {
+                      "kind": "number",
+                      "label": "Umkreis in km",
+                      "required": false,
+                      "placeholder": "10, 25 oder 50"
+                    }
+                  },
+                  {
+                    "id": "si4",
+                    "type": "input",
+                    "props": {
+                      "kind": "date",
+                      "label": "Frühester Kursbeginn",
+                      "required": false,
+                      "placeholder": "TT.MM.JJJJ"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "rr",
+                "type": "section",
+                "props": {
+                  "pad": "sm",
+                  "tone": "default",
+                  "align": "start",
+                  "layout": "row"
+                },
+                "children": [
+                  {
+                    "id": "rt",
+                    "type": "text",
+                    "props": {
+                      "size": "sm",
+                      "text": "Schnellauswahl Radius:",
+                      "color": "muted"
+                    }
+                  },
+                  {
+                    "id": "rb1",
+                    "type": "badge",
+                    "props": {
+                      "text": "10 km"
+                    }
+                  },
+                  {
+                    "id": "rb2",
+                    "type": "badge",
+                    "props": {
+                      "text": "25 km"
+                    }
+                  },
+                  {
+                    "id": "rb3",
+                    "type": "badge",
+                    "props": {
+                      "text": "50 km"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "results",
+            "type": "section",
+            "props": {
+              "pad": "lg",
+              "tone": "alt",
+              "align": "start",
+              "layout": "stack"
+            },
+            "children": [
+              {
+                "id": "rh",
+                "type": "heading",
+                "props": {
+                  "text": "Verfügbare Kurse",
+                  "level": "2"
+                }
+              },
+              {
+                "id": "rtx",
+                "type": "text",
+                "props": {
+                  "size": "md",
+                  "text": "Beispielansicht: Treffer im Umkreis von 25 km, sortiert nach Entfernung. Kurse aus deinem Lernpfad sind markiert.",
+                  "color": "muted"
+                }
+              },
+              {
+                "id": "grid",
+                "type": "section",
+                "props": {
+                  "pad": "sm",
+                  "tone": "alt",
+                  "align": "start",
+                  "layout": "grid2"
+                },
+                "children": [
+                  {
+                    "id": "c1",
+                    "type": "card",
+                    "props": {
+                      "tone": "default"
+                    },
+                    "children": [
+                      {
+                        "id": "c1b",
+                        "type": "badge",
+                        "props": {
+                          "text": "Nächster Schritt im Lernpfad"
+                        }
+                      },
+                      {
+                        "id": "c1h",
+                        "type": "heading",
+                        "props": {
+                          "text": "Sanitätsdienst – Grundlehrgang",
+                          "level": "3"
+                        }
+                      },
+                      {
+                        "id": "c1l",
+                        "type": "list",
+                        "props": {
+                          "items": "Ort: DRK-Kreisverband, Lehrsaal 1\nTermin: Kursbeginn laut Bildungsbörse\nFreie Plätze: 6\nEntfernung: 3 km",
+                          "ordered": false
+                        }
+                      },
+                      {
+                        "id": "c1btn",
+                        "type": "button",
+                        "props": {
+                          "href": "#anmeldung",
+                          "text": "Zur Anmeldung in der Bildungsbörse",
+                          "variant": "primary"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "c2",
+                    "type": "card",
+                    "props": {
+                      "tone": "default"
+                    },
+                    "children": [
+                      {
+                        "id": "c2b",
+                        "type": "badge",
+                        "props": {
+                          "text": "Voraussetzung"
+                        }
+                      },
+                      {
+                        "id": "c2h",
+                        "type": "heading",
+                        "props": {
+                          "text": "Erste-Hilfe-Ausbildung",
+                          "level": "3"
+                        }
+                      },
+                      {
+                        "id": "c2l",
+                        "type": "list",
+                        "props": {
+                          "items": "Ort: DRK-Ortsverein, Gemeindehaus\nTermin: Samstag, ganztägig\nFreie Plätze: 12\nEntfernung: 8 km",
+                          "ordered": false
+                        }
+                      },
+                      {
+                        "id": "c2btn",
+                        "type": "button",
+                        "props": {
+                          "href": "#anmeldung",
+                          "text": "Zur Anmeldung in der Bildungsbörse",
+                          "variant": "primary"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "c3",
+                    "type": "card",
+                    "props": {
+                      "tone": "default"
+                    },
+                    "children": [
+                      {
+                        "id": "c3b",
+                        "type": "badge",
+                        "props": {
+                          "text": "Wenige Plätze"
+                        }
+                      },
+                      {
+                        "id": "c3h",
+                        "type": "heading",
+                        "props": {
+                          "text": "Rettungshelfer",
+                          "level": "3"
+                        }
+                      },
+                      {
+                        "id": "c3l",
+                        "type": "list",
+                        "props": {
+                          "items": "Ort: DRK-Bildungszentrum\nTermin: Blockwoche, Mo–Fr\nFreie Plätze: 2\nEntfernung: 17 km",
+                          "ordered": false
+                        }
+                      },
+                      {
+                        "id": "c3btn",
+                        "type": "button",
+                        "props": {
+                          "href": "#anmeldung",
+                          "text": "Zur Anmeldung in der Bildungsbörse",
+                          "variant": "primary"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "c4",
+                    "type": "card",
+                    "props": {
+                      "tone": "default"
+                    },
+                    "children": [
+                      {
+                        "id": "c4b",
+                        "type": "badge",
+                        "props": {
+                          "text": "Fortbildung"
+                        }
+                      },
+                      {
+                        "id": "c4h",
+                        "type": "heading",
+                        "props": {
+                          "text": "Gruppenführer Bereitschaften",
+                          "level": "3"
+                        }
+                      },
+                      {
+                        "id": "c4l",
+                        "type": "list",
+                        "props": {
+                          "items": "Ort: DRK-Landesschule\nTermin: zwei Wochenenden\nFreie Plätze: 5\nEntfernung: 24 km",
+                          "ordered": false
+                        }
+                      },
+                      {
+                        "id": "c4btn",
+                        "type": "button",
+                        "props": {
+                          "href": "#anmeldung",
+                          "text": "Zur Anmeldung in der Bildungsbörse",
+                          "variant": "primary"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "info",
+            "type": "section",
+            "props": {
+              "pad": "md",
+              "tone": "default",
+              "align": "start",
+              "layout": "stack"
+            },
+            "children": [
+              {
+                "id": "anmeldung",
+                "type": "heading",
+                "props": {
+                  "text": "So funktioniert die Anmeldung",
+                  "level": "2"
+                }
+              },
+              {
+                "id": "il",
+                "type": "list",
+                "props": {
+                  "items": "Kurs auswählen und auf „Zur Anmeldung in der Bildungsbörse“ tippen\nDu wirst zur externen Kursseite der Bildungsbörse weitergeleitet\nDort meldest du dich an – Bestätigung und Unterlagen kommen vom Veranstalter",
+                  "ordered": true
+                }
+              },
+              {
+                "id": "it",
+                "type": "text",
+                "props": {
+                  "size": "sm",
+                  "text": "Freie Plätze und Termine werden live aus der Bildungsbörse geladen und können sich jederzeit ändern.",
+                  "color": "muted"
+                }
+              }
+            ]
+          },
+          {
+            "id": "cta",
+            "type": "section",
+            "props": {
+              "pad": "lg",
+              "tone": "accent",
+              "align": "center",
+              "layout": "stack"
+            },
+            "children": [
+              {
+                "id": "ctah",
+                "type": "heading",
+                "props": {
+                  "text": "Nicht sicher, welcher Kurs als Nächstes dran ist?",
+                  "align": "center",
+                  "level": "2"
+                }
+              },
+              {
+                "id": "ctat",
+                "type": "text",
+                "props": {
+                  "size": "md",
+                  "text": "Dein Lernpfad zeigt dir nach DRK-Standards, welche Ausbildungen dir noch fehlen und in welcher Reihenfolge du sie absolvierst.",
+                  "align": "center"
+                }
+              },
+              {
+                "id": "ctab",
+                "type": "button",
+                "props": {
+                  "href": "/lernpfad",
+                  "text": "Zum Lernpfad",
+                  "variant": "primary"
+                }
+              },
+              {
+                "id": "ctal",
+                "type": "link",
+                "props": {
+                  "href": "/meine-qualifikationen",
+                  "text": "Qualifikationen eintragen"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Anmelden",
+      "doc": {
+        "id": "root",
+        "type": "page",
+        "props": {},
+        "children": [
+          {
+            "id": "an-nav",
+            "type": "nav",
+            "props": {
+              "brand": "Deutsches Rotes Kreuz · Ausbildungsweg"
+            },
+            "children": [
+              {
+                "id": "an-n1",
+                "type": "link",
+                "props": {
+                  "href": "/",
+                  "text": "Start"
+                }
+              },
+              {
+                "id": "an-n2",
+                "type": "link",
+                "props": {
+                  "href": "/meine-qualifikationen",
+                  "text": "Meine Qualifikationen"
+                }
+              },
+              {
+                "id": "an-n3",
+                "type": "link",
+                "props": {
+                  "href": "/ausbildungsbaum",
+                  "text": "Ausbildungsbaum"
+                }
+              },
+              {
+                "id": "an-n4",
+                "type": "link",
+                "props": {
+                  "href": "/kurssuche",
+                  "text": "Kurssuche"
+                }
+              }
+            ]
+          },
+          {
+            "id": "an-hero",
+            "type": "section",
+            "props": {
+              "pad": "lg",
+              "tone": "alt",
+              "align": "start",
+              "layout": "stack"
+            },
+            "children": [
+              {
+                "id": "an-h1",
+                "type": "heading",
+                "props": {
+                  "text": "Wie möchtest du starten?",
+                  "align": "start",
+                  "level": "1"
+                }
+              },
+              {
+                "id": "an-ht",
+                "type": "text",
+                "props": {
+                  "size": "lg",
+                  "text": "Mit einem Profil speicherst du deine erreichten Ausbildungen dauerhaft und siehst deinen Fortschritt. Als Gast kannst du den Ausbildungsbaum und die Kurssuche sofort ausprobieren.",
+                  "align": "start",
+                  "color": "muted"
+                }
+              }
+            ]
+          },
+          {
+            "id": "an-grid",
+            "type": "section",
+            "props": {
+              "pad": "lg",
+              "tone": "default",
+              "align": "start",
+              "layout": "grid2"
+            },
+            "children": [
+              {
+                "id": "an-c1",
+                "type": "card",
+                "props": {
+                  "tone": "alt"
+                },
+                "children": [
+                  {
+                    "id": "an-c1b",
+                    "type": "badge",
+                    "props": {
+                      "text": "Empfohlen"
+                    }
+                  },
+                  {
+                    "id": "an-c1h",
+                    "type": "heading",
+                    "props": {
+                      "text": "Profil anlegen",
+                      "level": "2"
+                    }
+                  },
+                  {
+                    "id": "an-c1t",
+                    "type": "text",
+                    "props": {
+                      "size": "md",
+                      "text": "Danach richtest du auf deiner Profilseite deine bisher erreichten Aus- und Fortbildungen ein.",
+                      "color": "muted"
+                    }
+                  },
+                  {
+                    "id": "an-f",
+                    "type": "form",
+                    "props": {
+                      "title": "Neues Profil",
+                      "submit": "Profil anlegen"
+                    },
+                    "children": [
+                      {
+                        "id": "an-i1",
+                        "type": "input",
+                        "props": {
+                          "kind": "text",
+                          "label": "Vor- und Nachname",
+                          "required": true,
+                          "placeholder": "z. B. Alex Müller"
+                        }
+                      },
+                      {
+                        "id": "an-i2",
+                        "type": "input",
+                        "props": {
+                          "kind": "email",
+                          "label": "E-Mail-Adresse",
+                          "required": true,
+                          "placeholder": "name@beispiel.de"
+                        }
+                      },
+                      {
+                        "id": "an-i3",
+                        "type": "input",
+                        "props": {
+                          "kind": "password",
+                          "label": "Passwort",
+                          "required": true,
+                          "placeholder": "Mindestens 8 Zeichen"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "an-c1l",
+                    "type": "link",
+                    "props": {
+                      "href": "/meine-qualifikationen",
+                      "text": "Weiter zu meinen Qualifikationen"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "an-c2",
+                "type": "card",
+                "props": {
+                  "tone": "default"
+                },
+                "children": [
+                  {
+                    "id": "an-c2b",
+                    "type": "badge",
+                    "props": {
+                      "text": "Ohne Anmeldung"
+                    }
+                  },
+                  {
+                    "id": "an-c2h",
+                    "type": "heading",
+                    "props": {
+                      "text": "Als Gast nutzen",
+                      "level": "2"
+                    }
+                  },
+                  {
+                    "id": "an-c2t",
+                    "type": "text",
+                    "props": {
+                      "size": "md",
+                      "text": "Stöbere im Ausbildungsbaum und finde Kurse in deiner Nähe, ganz ohne Konto.",
+                      "color": "muted"
+                    }
+                  },
+                  {
+                    "id": "an-c2l",
+                    "type": "list",
+                    "props": {
+                      "items": "Ausbildungsbaum durchsuchen\nVoraussetzungen jeder Ausbildung ansehen\nKurse der Bildungsbörse im Umkreis finden\nHinweis: Als Gast werden deine Angaben nicht gespeichert",
+                      "ordered": false
+                    }
+                  },
+                  {
+                    "id": "an-c2btn",
+                    "type": "button",
+                    "props": {
+                      "href": "/ausbildungsbaum",
+                      "text": "Als Gast fortfahren",
+                      "variant": "secondary"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Ausbildungsbaum",
+      "doc": {
+        "id": "root",
+        "type": "page",
+        "props": {},
+        "children": [
+          {
+            "id": "ab-nav",
+            "type": "nav",
+            "props": {
+              "brand": "Deutsches Rotes Kreuz · Ausbildungsweg"
+            },
+            "children": [
+              {
+                "id": "ab-n1",
+                "type": "link",
+                "props": {
+                  "href": "/",
+                  "text": "Start"
+                }
+              },
+              {
+                "id": "ab-n2",
+                "type": "link",
+                "props": {
+                  "href": "/meine-qualifikationen",
+                  "text": "Meine Qualifikationen"
+                }
+              },
+              {
+                "id": "ab-n3",
+                "type": "link",
+                "props": {
+                  "href": "/ausbildungsbaum",
+                  "text": "Ausbildungsbaum"
+                }
+              },
+              {
+                "id": "ab-n4",
+                "type": "link",
+                "props": {
+                  "href": "/kurssuche",
+                  "text": "Kurssuche"
+                }
+              }
+            ]
+          },
+          {
+            "id": "ab-hero",
+            "type": "section",
+            "props": {
+              "pad": "lg",
+              "tone": "alt",
+              "align": "start",
+              "layout": "stack"
+            },
+            "children": [
+              {
+                "id": "ab-hb",
+                "type": "badge",
+                "props": {
+                  "text": "Beispielansicht"
+                }
+              },
+              {
+                "id": "ab-h1",
+                "type": "heading",
+                "props": {
+                  "text": "Dein Ausbildungsbaum",
+                  "align": "start",
+                  "level": "1"
+                }
+              },
+              {
+                "id": "ab-ht",
+                "type": "text",
+                "props": {
+                  "size": "lg",
+                  "text": "Hier siehst du, welche Ausbildungen du schon erreicht hast und welche noch offen sind. Suche nach einer Ausbildung oder tippe sie an, um zu sehen, was du dafür noch benötigst.",
+                  "align": "start",
+                  "color": "muted"
+                }
+              },
+              {
+                "id": "ab-f",
+                "type": "form",
+                "props": {
+                  "title": "Ausbildung suchen",
+                  "submit": "Suchen"
+                },
+                "children": [
+                  {
+                    "id": "ab-fi",
+                    "type": "input",
+                    "props": {
+                      "kind": "text",
+                      "label": "Ausbildung",
+                      "required": false,
+                      "placeholder": "z. B. Rettungssanitäter:in, Gruppenführer:in"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ab-leg",
+            "type": "section",
+            "props": {
+              "pad": "sm",
+              "tone": "default",
+              "align": "start",
+              "layout": "row"
+            },
+            "children": [
+              {
+                "id": "ab-lb1",
+                "type": "badge",
+                "props": {
+                  "text": "✓ Erreicht"
+                }
+              },
+              {
+                "id": "ab-lb2",
+                "type": "badge",
+                "props": {
+                  "text": "Jetzt möglich"
+                }
+              },
+              {
+                "id": "ab-lb3",
+                "type": "badge",
+                "props": {
+                  "text": "Gesperrt"
+                }
+              }
+            ]
+          },
+          {
+            "id": "ab-tree",
+            "type": "section",
+            "props": {
+              "pad": "lg",
+              "tone": "default",
+              "align": "start",
+              "layout": "stack"
+            },
+            "children": [
+              {
+                "id": "ab-th",
+                "type": "heading",
+                "props": {
+                  "text": "Ausbildungen nach Ebenen",
+                  "level": "2"
+                }
+              },
+              {
+                "id": "ab-l1",
+                "type": "section",
+                "props": {
+                  "pad": "sm",
+                  "tone": "default",
+                  "align": "start",
+                  "layout": "stack"
+                },
+                "children": [
+                  {
+                    "id": "ab-l1h",
+                    "type": "heading",
+                    "props": {
+                      "text": "Ebene 1 · Grundlagen",
+                      "color": "muted",
+                      "level": "3"
+                    }
+                  },
+                  {
+                    "id": "ab-l1g",
+                    "type": "section",
+                    "props": {
+                      "pad": "sm",
+                      "tone": "default",
+                      "align": "start",
+                      "layout": "grid3"
+                    },
+                    "children": [
+                      {
+                        "id": "ab-a1",
+                        "type": "card",
+                        "props": {
+                          "tone": "alt"
+                        },
+                        "children": [
+                          {
+                            "id": "ab-a1b",
+                            "type": "badge",
+                            "props": {
+                              "text": "✓ Erreicht"
+                            }
+                          },
+                          {
+                            "id": "ab-a1h",
+                            "type": "heading",
+                            "props": {
+                              "text": "Erste-Hilfe-Ausbildung",
+                              "level": "3"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "id": "ab-a2",
+                        "type": "card",
+                        "props": {
+                          "tone": "alt"
+                        },
+                        "children": [
+                          {
+                            "id": "ab-a2b",
+                            "type": "badge",
+                            "props": {
+                              "text": "✓ Erreicht"
+                            }
+                          },
+                          {
+                            "id": "ab-a2h",
+                            "type": "heading",
+                            "props": {
+                              "text": "Rotkreuz-Einführungsseminar",
+                              "level": "3"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "ab-l2",
+                "type": "section",
+                "props": {
+                  "pad": "sm",
+                  "tone": "default",
+                  "align": "start",
+                  "layout": "stack"
+                },
+                "children": [
+                  {
+                    "id": "ab-l2h",
+                    "type": "heading",
+                    "props": {
+                      "text": "Ebene 2 · Fachdienstausbildung",
+                      "color": "muted",
+                      "level": "3"
+                    }
+                  },
+                  {
+                    "id": "ab-l2g",
+                    "type": "section",
+                    "props": {
+                      "pad": "sm",
+                      "tone": "default",
+                      "align": "start",
+                      "layout": "grid3"
+                    },
+                    "children": [
+                      {
+                        "id": "ab-b1",
+                        "type": "card",
+                        "props": {
+                          "tone": "default"
+                        },
+                        "children": [
+                          {
+                            "id": "ab-b1b",
+                            "type": "badge",
+                            "props": {
+                              "text": "Jetzt möglich"
+                            }
+                          },
+                          {
+                            "id": "ab-b1h",
+                            "type": "heading",
+                            "props": {
+                              "text": "Sanitätsausbildung",
+                              "level": "3"
+                            }
+                          },
+                          {
+                            "id": "ab-b1l",
+                            "type": "link",
+                            "props": {
+                              "href": "#detail",
+                              "text": "Benötigte Ausbildungen anzeigen"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "id": "ab-b2",
+                        "type": "card",
+                        "props": {
+                          "tone": "default"
+                        },
+                        "children": [
+                          {
+                            "id": "ab-b2b",
+                            "type": "badge",
+                            "props": {
+                              "text": "Jetzt möglich"
+                            }
+                          },
+                          {
+                            "id": "ab-b2h",
+                            "type": "heading",
+                            "props": {
+                              "text": "Betreuungsdienst",
+                              "level": "3"
+                            }
+                          },
+                          {
+                            "id": "ab-b2l",
+                            "type": "link",
+                            "props": {
+                              "href": "#detail",
+                              "text": "Benötigte Ausbildungen anzeigen"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "id": "ab-b3",
+                        "type": "card",
+                        "props": {
+                          "tone": "default"
+                        },
+                        "children": [
+                          {
+                            "id": "ab-b3b",
+                            "type": "badge",
+                            "props": {
+                              "text": "Jetzt möglich"
+                            }
+                          },
+                          {
+                            "id": "ab-b3h",
+                            "type": "heading",
+                            "props": {
+                              "text": "Rettungshelfer:in",
+                              "level": "3"
+                            }
+                          },
+                          {
+                            "id": "ab-b3l",
+                            "type": "link",
+                            "props": {
+                              "href": "#detail",
+                              "text": "Benötigte Ausbildungen anzeigen"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "ab-l3",
+                "type": "section",
+                "props": {
+                  "pad": "sm",
+                  "tone": "default",
+                  "align": "start",
+                  "layout": "stack"
+                },
+                "children": [
+                  {
+                    "id": "ab-l3h",
+                    "type": "heading",
+                    "props": {
+                      "text": "Ebene 3 · Aufbau und Führung",
+                      "color": "muted",
+                      "level": "3"
+                    }
+                  },
+                  {
+                    "id": "ab-l3g",
+                    "type": "section",
+                    "props": {
+                      "pad": "sm",
+                      "tone": "default",
+                      "align": "start",
+                      "layout": "grid3"
+                    },
+                    "children": [
+                      {
+                        "id": "ab-c1",
+                        "type": "card",
+                        "props": {
+                          "tone": "default"
+                        },
+                        "children": [
+                          {
+                            "id": "ab-c1b",
+                            "type": "badge",
+                            "props": {
+                              "text": "Gesperrt"
+                            }
+                          },
+                          {
+                            "id": "ab-c1h",
+                            "type": "heading",
+                            "props": {
+                              "text": "Rettungssanitäter:in",
+                              "level": "3"
+                            }
+                          },
+                          {
+                            "id": "ab-c1l",
+                            "type": "link",
+                            "props": {
+                              "href": "#detail",
+                              "text": "Benötigte Ausbildungen anzeigen"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "id": "ab-c2",
+                        "type": "card",
+                        "props": {
+                          "tone": "default"
+                        },
+                        "children": [
+                          {
+                            "id": "ab-c2b",
+                            "type": "badge",
+                            "props": {
+                              "text": "Gesperrt"
+                            }
+                          },
+                          {
+                            "id": "ab-c2h",
+                            "type": "heading",
+                            "props": {
+                              "text": "Gruppenführer:in Bereitschaften",
+                              "level": "3"
+                            }
+                          },
+                          {
+                            "id": "ab-c2l",
+                            "type": "link",
+                            "props": {
+                              "href": "#detail",
+                              "text": "Benötigte Ausbildungen anzeigen"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "detail",
+            "type": "section",
+            "props": {
+              "pad": "lg",
+              "tone": "alt",
+              "align": "start",
+              "layout": "stack"
+            },
+            "children": [
+              {
+                "id": "ab-db",
+                "type": "badge",
+                "props": {
+                  "text": "Ausgewählt"
+                }
+              },
+              {
+                "id": "ab-dh",
+                "type": "heading",
+                "props": {
+                  "text": "Rettungssanitäter:in – das brauchst du noch",
+                  "level": "2"
+                }
+              },
+              {
+                "id": "ab-dt",
+                "type": "text",
+                "props": {
+                  "size": "md",
+                  "text": "Erste-Hilfe-Ausbildung und Einführungsseminar hast du bereits. Diese Schritte fehlen dir noch, in dieser Reihenfolge:",
+                  "color": "muted"
+                }
+              },
+              {
+                "id": "ab-dl",
+                "type": "list",
+                "props": {
+                  "items": "Rettungshelfer:in – jetzt möglich\nKlinik- und Rettungswachenpraktikum\nAbschlusslehrgang mit Prüfung zur Rettungssanitäter:in",
+                  "ordered": true
+                }
+              },
+              {
+                "id": "ab-dbtn",
+                "type": "button",
+                "props": {
+                  "href": "/kurssuche",
+                  "text": "Kurse für den nächsten Schritt finden",
+                  "variant": "primary"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
